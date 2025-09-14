@@ -1,0 +1,40 @@
+.category_container{
+    display: flex;
+    flex-direction: column;
+}
+
+.category_list{
+    list-style-type: none;
+    display: flex;
+}
+
+.category_btn{
+    background-color: transparent;
+    border-radius: 5px;
+    border: 1px solid grey;
+    margin-right: 3px;
+    padding: 5px;
+}
+
+.active_category{
+    color: #ffffff;
+    background-color: #FF941A;
+    border: 0px;
+}
+
+.itemCount_filter {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  margin-top: 12px !important;
+  padding: 8px 12px !important;
+  border-radius: 8px !important;
+  width: 328;
+  height: 26;
+  top: 155px;
+  left: 16px;
+  opacity: 1;
+  gap: 44px;
+}
+
+

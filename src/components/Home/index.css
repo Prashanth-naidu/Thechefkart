@@ -1,0 +1,39 @@
+.main_container{
+    width: 100vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 5px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+}
+
+.search_bar{
+    border: 1px solid black;
+    border-radius: 8px;
+    width: 300px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.input_search{
+    width: 80%;
+    border: none;
+}
+
+.total_count{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+}
+
+.continue{
+    color: #ffffff;
+    background-color: #000000;
+    border-radius: 8px;
+    width: 50%;
+}

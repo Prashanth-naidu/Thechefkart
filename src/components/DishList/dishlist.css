@@ -1,0 +1,83 @@
+.items{
+    list-style-type: none;
+}
+
+.each_item{
+    display: flex;
+    height: 20%;
+    margin-bottom: 5px;
+}
+
+.veg-icon {
+  width: 13px !important;
+  height: 13px !important;
+  border: 2px solid green !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 3px !important;
+  margin-left: 6px !important;
+}
+
+.veg-icon::after {
+  content: "" !important;
+  width: 8px !important;
+  height: 8px !important;
+  background-color: green !important;
+  border-radius: 50% !important;
+}
+
+.nonveg-icon {
+  width: 13px !important;
+  height: 13px !important;
+  border: 2px solid red !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 3px !important;
+  margin-left: 6px !important;
+}
+
+.nonveg-icon::after {
+  content: "" !important;
+  width: 8px !important;
+  height: 8px !important;
+  background-color: red !important;
+  border-radius: 50% !important;
+}
+
+.ingredients{
+    color: #FF941A;
+}
+
+.image {
+  position: relative;   /* parent positioning */
+  width: 200px;
+  height: 150px;
+  background-size: cover;
+  background-position: center;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-right: 15px;
+}
+
+.image button {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;                 /* start from the middle */
+  transform: translateX(-50%); /* shift back to exact center */
+  background: white;
+  color: green;
+  font-weight: bold;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: all 0.2s ease-in-out;
+}
+
+.image button:hover {
+  background: #f5f5f5;
+  transform: translateX(-50%) scale(1.05);
+}
