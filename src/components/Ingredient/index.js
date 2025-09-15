@@ -17,7 +17,7 @@ const Ingredients = () => {
     );
   }
 
-  const { name, description, image, ingredients } = dish;
+  const { name, description, ingredients } = dish;
 
   return (
     <div className="ingredient_list">

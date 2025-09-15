@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import './index.css'
 
 const MealTypes = (props) =>{
@@ -101,8 +101,6 @@ const MealTypes = (props) =>{
                         </div>
                     </div>
                 )
-            
-  
             }
         </div>
     )

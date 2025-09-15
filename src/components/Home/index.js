@@ -1,4 +1,3 @@
-import { Link } from 'react-router-dom';
 import { useState, useEffect } from 'react';
 import { FaSearch, FaArrowLeft, FaArrowRight } from "react-icons/fa";
 import { dishes as mockDishes} from '../../data/mockDishes';
@@ -7,7 +6,7 @@ import MealTypes from '../MealTypes';
 import './index.css'
 
 const Home = () =>{
-    const[dishes, setDishes] = useState(mockDishes)
+    const dishes =  mockDishes
 
   const[filteredDishes, setFilteredDishes] = useState(mockDishes)
 
@@ -19,14 +18,10 @@ const Home = () =>{
 
   useEffect(() =>{
     if(selectedCategory !== ""){
-      const filteredOne = dishes.filter(each =>{
-        if(each.mealType === selectedCategory){
-          return each
-        }
-      })
+      const filteredOne = dishes.filter(each => each.mealType === selectedCategory)
       setFilteredDishes(filteredOne)
     }
-  }, [selectedCategory])
+  }, [selectedCategory, dishes])
 
   const onChangeCategory = category =>{
     setSelectedCategory(category)
@@ -67,17 +62,13 @@ const onClickNonVeg = (value) =>{
 
   useEffect(() =>{
     if(searchTerm !==""){
-      const searchedOne = filteredDishes.filter(each =>{
-        if(each.name.toLowerCase().includes(searchTerm.toLowerCase())){
-          return each
-        }
-      })
+      const searchedOne = dishes.filter(each => each.name.toLowerCase().includes(searchTerm.toLowerCase()))
 
       setFilteredDishes(searchedOne)
     }else if(searchTerm === ""){
       setFilteredDishes(dishes)
     }
-  },[searchTerm])
+  },[searchTerm, dishes])
 
   const onChangeTerm = (e) =>{
     setSearchTerm(e.target.value)
